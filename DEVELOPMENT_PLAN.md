@@ -1890,6 +1890,19 @@ npm run dev:redis  # Redis (Docker)
 
 ## 13. Timeline & Milestones
 
+> **⚠️ Important Note on Resource Constraints:**
+> 
+> The timeline below assumes **full-time developers (8 hours/day)**. For **part-time development** (2-3 hours/day, 2 developers), please refer to **[REALISTIC_TIMELINE.md](./REALISTIC_TIMELINE.md)** for a revised timeline that accounts for:
+> - 2 developers (1 backend, 1 frontend)
+> - 2-3 hours per day each
+> - 5 days per week
+> - **Total: 20-30 hours/week (vs 80+ hours/week for full-time)**
+> 
+> **Realistic Timeline Options:**
+> - **Extended Timeline:** 12-14 weeks (full MVP scope)
+> - **Reduced Scope MVP:** 7-8 weeks (core features only)
+> - **Phased Approach:** Multiple phases over 4-6 months
+
 ### Phase 1: Foundation (Week 1)
 
 - [ ] Architecture finalization
@@ -1898,6 +1911,8 @@ npm run dev:redis  # Redis (Docker)
 - [ ] CI/CD pipeline setup
 - [ ] Database schema design
 - [ ] Authentication system
+
+**Estimated Hours:** 40-60 hours (full-time team)
 
 ### Phase 2: Core Features (Week 2-4)
 
@@ -1909,6 +1924,8 @@ npm run dev:redis  # Redis (Docker)
 - [ ] B2C: Cart & wishlist
 - [ ] Search & filtering
 
+**Estimated Hours:** 120-180 hours (full-time team)
+
 ### Phase 3: Admin & Polish (Week 5-6)
 
 - [ ] Admin product management
@@ -1917,6 +1934,8 @@ npm run dev:redis  # Redis (Docker)
 - [ ] Company profiles (B2B)
 - [ ] UI/UX improvements
 - [ ] Responsive design completion
+
+**Estimated Hours:** 80-120 hours (full-time team)
 
 ### Phase 4: Testing & Deployment (Week 7)
 
@@ -1927,6 +1946,15 @@ npm run dev:redis  # Redis (Docker)
 - [ ] Staging deployment
 - [ ] Production deployment
 - [ ] Monitoring setup
+
+**Estimated Hours:** 40-60 hours (full-time team)
+
+**Total Estimated Hours:** 280-420 hours (full-time team)
+
+**For Part-Time Team (2-3 hours/day):**
+- **Available Hours:** 140-210 hours over 7 weeks
+- **Gap:** 140-210 hours short
+- **Recommendation:** Extend to 12-14 weeks OR reduce scope
 
 ---
 
